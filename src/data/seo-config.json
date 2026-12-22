@@ -1,0 +1,165 @@
+{
+  "games": {
+    "desawar": {
+      "slug": "desawar",
+      "displayName": "Desawar",
+      "meta_title": "Desawar Result Today, Timing & Chart | Satta Live",
+      "meta_description": "Check today's Desawar informational result, yesterday's declared number, official announcement timing, and the full monthly chart on Satta Live.",
+      "h1_title": "Desawar Live Result & Historical Record Chart",
+      "result_timing": "05:00 AM IST (Check latest update time)",
+      "intro_content": "The Desawar result archive on Satta Live provides timely informational updates alongside a structured day-by-day monthly record chart. Visitors can review today's declared number, compare it with yesterday's record, and browse full monthly and yearly archives without clutter.",
+      "faqs": [
+        {
+          "question": "When is the Desawar daily result usually updated?",
+          "answer": "Desawar updates are typically published in the early morning hours around 03:30 AM to 05:30 AM IST, depending on the official announcement schedule."
+        },
+        {
+          "question": "Where can I check previous Desawar monthly records?",
+          "answer": "You can view the full day-by-day record for the current month right on this page or open the dedicated Desawar historical chart page to browse prior months and years."
+        },
+        {
+          "question": "Does Satta Live charge anything to view Desawar charts?",
+          "answer": "No. All live informational updates and historical Desawar record charts on Satta Live are completely free to browse."
+        }
+      ]
+    },
+    "delhi-bazar": {
+      "slug": "delhi-bazar",
+      "displayName": "Delhi Bazar",
+      "meta_title": "Delhi Bazar Result Today & Chart | Satta Live",
+      "meta_description": "View today's Delhi Bazar live result, yesterday's record, daily schedule timing, and full monthly historical archive table on Satta Live.",
+      "h1_title": "Delhi Bazar Live Result & Historical Record Chart",
+      "result_timing": "03:00 PM IST (Afternoon Schedule)",
+      "intro_content": "Track daily Delhi Bazar result records and historical monthly trends in one place. This dedicated informational page displays the latest announced number, previous day's reference, and a full day-wise monthly table for easy record keeping.",
+      "faqs": [
+        {
+          "question": "What time is the Delhi Bazar result published?",
+          "answer": "Delhi Bazar results are generally updated in the afternoon schedule around 03:00 PM IST as soon as official figures are declared."
+        },
+        {
+          "question": "How can I browse older Delhi Bazar monthly charts?",
+          "answer": "Use the month and year archive link on this page to view Delhi Bazar historical charts across earlier months and years."
+        },
+        {
+          "question": "Are Delhi Bazar records updated automatically?",
+          "answer": "Yes. Satta Live syncs with the live results feed and refreshes cached pages within 60 seconds of an update."
+        }
+      ]
+    },
+    "shree-ganesh": {
+      "slug": "shree-ganesh",
+      "displayName": "Shree Ganesh",
+      "meta_title": "Shree Ganesh Result Today & Chart | Satta Live",
+      "meta_description": "Check today's Shree Ganesh informational result, previous day's number, announcement timing, and day-by-day monthly record chart on Satta Live.",
+      "h1_title": "Shree Ganesh Live Result & Historical Record Chart",
+      "result_timing": "04:30 PM IST (Afternoon Schedule)",
+      "intro_content": "Stay informed with the latest Shree Ganesh daily update and verified monthly record history. Satta Live organizes each day's number chronologically so researchers and regular visitors can check historical patterns cleanly.",
+      "faqs": [
+        {
+          "question": "When is Shree Ganesh result declared each day?",
+          "answer": "Shree Ganesh updates are normally announced in the late afternoon around 04:30 PM IST."
+        },
+        {
+          "question": "Can I compare today's and yesterday's Shree Ganesh numbers?",
+          "answer": "Yes. Both today's status and yesterday's declared number appear at the top of this page, followed by the full monthly table."
+        },
+        {
+          "question": "Is historical Shree Ganesh data available for past years?",
+          "answer": "Yes, you can explore multi-year monthly archives on the Shree Ganesh chart archive page."
+        }
+      ]
+    },
+    "faridabad": {
+      "slug": "faridabad",
+      "displayName": "Faridabad",
+      "meta_title": "Faridabad Result Today, Timing & Chart | Satta Live",
+      "meta_description": "Get today's Faridabad live result, yesterday's record, daily update timing, and complete monthly historical record table on Satta Live.",
+      "h1_title": "Faridabad Live Result & Historical Record Chart",
+      "result_timing": "06:00 PM IST (Evening Schedule)",
+      "intro_content": "Review today's Faridabad announcement alongside yesterday's entry and a full monthly record sheet. Satta Live maintains clean historical logs for Faridabad so you can inspect past daily entries quickly on desktop or mobile.",
+      "faqs": [
+        {
+          "question": "What is the daily announcement timing for Faridabad?",
+          "answer": "Faridabad results are typically updated in the early evening around 06:00 PM IST."
+        },
+        {
+          "question": "How is the Faridabad historical chart organized?",
+          "answer": "Each row represents a calendar date of the selected month and shows the recorded number for that day, or '--' if no entry was published."
+        },
+        {
+          "question": "Is Satta Live an informational tracking portal?",
+          "answer": "Yes. Satta Live strictly publishes informational updates and archived statistical charts for reference purposes."
+        }
+      ]
+    },
+    "new-faridabad": {
+      "slug": "new-faridabad",
+      "displayName": "New Faridabad",
+      "meta_title": "New Faridabad Result Today & Chart | Satta Live",
+      "meta_description": "Check today's New Faridabad informational result, yesterday's reference number, schedule timing, and monthly historical chart on Satta Live.",
+      "h1_title": "New Faridabad Live Result & Historical Record Chart",
+      "result_timing": "06:00 PM IST (Evening Schedule)",
+      "intro_content": "Follow daily New Faridabad updates and monthly historical records on Satta Live. This dedicated page displays today's status, yesterday's recorded value, and a chronological chart for the current month.",
+      "faqs": [
+        {
+          "question": "When are New Faridabad updates posted?",
+          "answer": "New Faridabad results are generally posted in the evening schedule around 06:00 PM to 07:00 PM IST once officially declared."
+        },
+        {
+          "question": "How can I view New Faridabad data from previous months?",
+          "answer": "Click the Monthly Chart link on this page to select any available month and year in the archive."
+        },
+        {
+          "question": "What does '--' mean in the New Faridabad table?",
+          "answer": "A '--' placeholder indicates that a result for that specific date or time slot has not yet been declared or recorded."
+        }
+      ]
+    },
+    "ghaziabad": {
+      "slug": "ghaziabad",
+      "displayName": "Ghaziabad",
+      "meta_title": "Ghaziabad Result Today, Timing & Chart | Satta Live",
+      "meta_description": "Check today's Ghaziabad result update, yesterday's number, official schedule timing, and full monthly historical chart on Satta Live.",
+      "h1_title": "Ghaziabad Live Result & Historical Record Chart",
+      "result_timing": "08:30 PM IST (Night Schedule)",
+      "intro_content": "Browse up-to-date Ghaziabad informational results and historical monthly charts in a fast, readable layout. Compare today's declared figure with yesterday's number and review every day of the month in one table.",
+      "faqs": [
+        {
+          "question": "What time is the Ghaziabad daily result updated?",
+          "answer": "Ghaziabad updates are typically announced at night around 08:30 PM to 09:30 PM IST."
+        },
+        {
+          "question": "Where can I see older Ghaziabad record charts?",
+          "answer": "Open the Ghaziabad historical chart page to switch between any archived month and year."
+        },
+        {
+          "question": "How fast does Satta Live display new Ghaziabad updates?",
+          "answer": "Once published in the central database, server-cached pages refresh automatically within 45 to 60 seconds."
+        }
+      ]
+    },
+    "gali": {
+      "slug": "gali",
+      "displayName": "Gali",
+      "meta_title": "Gali Result Today, Timing & Chart | Satta Live",
+      "meta_description": "View today's Gali informational result, yesterday's declared number, official schedule timing, and complete monthly record chart on Satta Live.",
+      "h1_title": "Gali Live Result & Historical Record Chart",
+      "result_timing": "11:30 PM IST (Late Night Schedule)",
+      "intro_content": "Check today's Gali informational result along with yesterday's number and the complete monthly record table. Satta Live compiles Gali historical entries cleanly so you can track daily records and browse monthly archives effortlessly.",
+      "faqs": [
+        {
+          "question": "When is the Gali result usually announced?",
+          "answer": "Gali updates are normally declared late at night around 11:30 PM IST."
+        },
+        {
+          "question": "Can I inspect full monthly Gali records on mobile?",
+          "answer": "Yes. Both the Gali result page and monthly archive chart are mobile-friendly and server-rendered for fast loading."
+        },
+        {
+          "question": "How accurate are the Gali historical charts?",
+          "answer": "Historical entries are pulled directly from the live record archive so every date matches the official published history."
+        }
+      ]
+    }
+  }
+}
